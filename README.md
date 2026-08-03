@@ -8,7 +8,7 @@
 - 🧠 I am currently learning Systems, Design & Architecture 
 - 🎯 **2024 Goals:** Contribute to open source and build innovative projects
 - 🤝 **Looking to collaborate** on web development projects
-- 🎮 **Fun fact:** I love video games, anime, music & singing
+- 🎮 **Fun fact:** I love video games, music & singing
 
 
 ### Tech Stack
